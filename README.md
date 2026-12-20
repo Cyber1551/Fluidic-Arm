@@ -27,10 +27,6 @@ Open the screen with a screwdriver. It has two tabs: the first holds the `Roboti
 
 <img src="/img/robotarm.png" alt="Robotic Arm tab" width="250"> <img src="/img/fluidregulator.png" alt="Fluid Regulator tab" width="250">
 
-### Icons
-
-The item icons are GregTech's `Fluid Regulator` with a pincer added, so they sit alongside GregTech's own covers. The icons used before version 1.1.0 are kept in [`backup/old-icons`](backup/old-icons).
-
 ## Config
 
 The `Fluidic Arm` cover can be configured to use different recipe types.
@@ -58,7 +54,7 @@ The `none` option disables all recipes for the cover. Useful if you are making a
 
 ## Building
 
-The build uses the GregTechCEu buildscript (RetroFuturaGradle) and needs a Java 17 JDK; the mod itself targets Java 8.
+The build uses the GregTechCEu buildscript (RetroFuturaGradle) and needs JDK 17 to 22 to run Gradle; the mod itself targets Java 8.
 
 ```
 ./gradlew build      # jar in build/libs
