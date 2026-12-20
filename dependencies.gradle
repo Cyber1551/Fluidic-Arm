@@ -1,0 +1,29 @@
+// Add your dependencies here. See https://github.com/GregTechCEu/Buildscripts for the supported configurations.
+dependencies {
+    // GregTech CE Unofficial and its required library (from the GTCEu Maven)
+    implementation("codechicken:codechickenlib:3.2.3.358") {
+        transitive = false
+    }
+    implementation("gregtech:gregtech:2.8.10-beta") {
+        transitive = false
+    }
+
+    // GregTech's materials carry CraftTweaker annotations; without them javac warns about unknown enum constants
+    compileOnly("CraftTweaker2:CraftTweaker2-MC1120-Main:1.12-4.1.20.684")
+}
+
+// Dev runtime on Apple Silicon only: the 1.12 narrator has no arm64 JNA/objc-bridge that runs on Java 8, so run the client as x86_64 under Rosetta
+if (System.getProperty('os.name').toLowerCase().contains('mac') && System.getProperty('os.arch') == 'aarch64') {
+    configurations.named('lwjgl2Classpath') {
+        resolutionStrategy.dependencySubstitution {
+            substitute(module('org.lwjgl.lwjgl:lwjgl-platform-natives-osx-arm64')).using(module('org.lwjgl.lwjgl:lwjgl-platform:2.9.4-nightly-20150209')).withClassifier('natives-osx')
+        }
+    }
+
+    tasks.named('runClient') {
+        javaLauncher = javaToolchains.launcherFor {
+            languageVersion = JavaLanguageVersion.of(8)
+            vendor = JvmVendorSpec.ADOPTIUM
+        }
+    }
+}

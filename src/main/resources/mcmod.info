@@ -1,8 +1,8 @@
 [
 {
-  "modid": "fluidic_arm",
-  "name": "Fluidic Arm",
-  "description": "Adds new fluidic arm covers whichs transfers both items and fluids at once.",
+  "modid": "${modid}",
+  "name": "${modname}",
+  "description": "Adds Fluidic Arm covers, which transfer both items and fluids at once.",
   "version": "${version}",
   "mcversion": "${mcversion}",
   "url": "",

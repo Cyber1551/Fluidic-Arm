@@ -21,3 +21,5 @@ build
 eclipse
 run
 .vscode/settings.json
+.DS_Store
+.claude/

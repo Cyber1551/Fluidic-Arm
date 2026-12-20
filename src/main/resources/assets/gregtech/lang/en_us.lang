@@ -8,5 +8,5 @@ metaitem.fluidic_arm.zpm.name=ZPM Fluidic Arm
 metaitem.fluidic_arm.uv.name=UV Fluidic Arm
 metaitem.fluidic_arm.tooltip=Transfers §fItems§7 and §fFluids§7 at specific rates as §fCover§7.
 
-metaitem.fluidic_arm.covermode.item=Cover Mode/n§7Displaying §6Robotic Arm§7 Settings
-metaitem.fluidic_arm.covermode.fluid=Cover Mode/n§7Displaying §9Fluid Regulator§7 Settings
+cover.fluidic_arm.tab.robotic_arm=Robotic Arm Settings
+cover.fluidic_arm.tab.fluid_regulator=Fluid Regulator Settings
