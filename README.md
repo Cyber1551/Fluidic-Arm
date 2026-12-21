@@ -1,6 +1,6 @@
 # Fluidic Arm
 
-[![MCVersion](https://img.shields.io/badge/Available%20for-MC%201.20%20-informational)](https://www.curseforge.com/minecraft/mc-mods/fluidic-arm) [![License](https://img.shields.io/badge/License-LGPLv3-orange.svg?style=flat-square)](LICENSE)
+[![MCVersion](https://img.shields.io/badge/Available%20for-MC%201.20%20|%201.12%20-informational)](https://www.curseforge.com/minecraft/mc-mods/fluidic-arm) [![License](https://img.shields.io/badge/License-LGPLv3-orange.svg?style=flat-square)](LICENSE)
 ---
 
 ## About
